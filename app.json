@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Blue Ribbon Mobile",
+    "slug": "blue-ribbon-mobile",
+    "version": "1.0.0",
+    "icon": "./assets/logo.jpeg",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/logo.jpeg",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.jpeg",
+        "backgroundColor": "#FFFFFF"
+      },
+      "package": "com.anonymous.blueribbonmobile"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

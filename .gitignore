@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+
+# expo / react-native
+.expo/
+.expo-shared/
+
+# android build artifacts
+android/.gradle/
+android/app/build/
+android/build/
+
+# local env
+.env
+.env.*
+
+# macOS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
